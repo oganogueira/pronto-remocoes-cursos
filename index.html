@@ -127,12 +127,12 @@ h1,h2,h3,h4{font-family:'Montserrat',sans-serif;line-height:1.15;letter-spacing:
 @media(max-width:620px){.grid-del{grid-template-columns:1fr}}
 
 /* galeria prática */
-.strip{display:grid;grid-template-columns:2fr 1fr 1fr;gap:14px;margin-top:44px}
-.strip figure{position:relative;border-radius:16px;overflow:hidden}
+.strip{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:44px}
+.strip figure{position:relative;border-radius:16px;overflow:hidden;aspect-ratio:1/1}
 .strip img{width:100%;height:100%;object-fit:cover;aspect-ratio:auto;min-height:220px;transition:transform .6s}
 .strip figure:hover img{transform:scale(1.06)}
 .strip figcaption{position:absolute;left:12px;bottom:12px;background:rgba(2,22,49,.82);color:#fff;font:700 13px 'Montserrat';padding:8px 12px;border-radius:10px}
-@media(max-width:760px){.strip{grid-template-columns:1fr}.strip img{min-height:200px;max-height:260px}}
+@media(max-width:760px){.strip{grid-template-columns:1fr}.strip figure{aspect-ratio:4/3}}
 
 /* como funciona */
 .how{background:linear-gradient(180deg,#fff,var(--cream))}
@@ -356,7 +356,7 @@ footer .credits{font-size:12px;color:#6f84a5;width:100%;border-top:1px solid rgb
 
     <div class="strip">
       <figure class="rv"><img src="img/simulado.jpg" alt="Simulado de atendimento a múltiplas vítimas com participação da Pronto Remoções"><figcaption>Simulado com órgãos públicos</figcaption></figure>
-      <figure class="rv"><img src="img/rcp-pratica.jpg" alt="Equipe da Pronto Remoções em prática de RCP no manequim"><figcaption>Prática de RCP</figcaption></figure>
+      <figure class="rv"><img src="img/rcp-pratica.jpg" alt="Equipe da Pronto Remoções em prática de RCP no manequim"><figcaption>Simulado de RCP</figcaption></figure>
       <figure class="rv"><img src="img/treino-empresa.jpg" alt="Treinamento de primeiros socorros da Pronto Remoções na SIPAT de uma empresa"><figcaption>Treinamento na empresa (SIPAT)</figcaption></figure>
     </div>
   </div>
